@@ -11,7 +11,7 @@ export const factories: Factory[] = [
   ["Materials & specs", "FNF Trend Fashion LTD.", "Gained practical insight into how raw materials, accessories and buyer requirements are coordinated.", "Sourcing & trims"],
 ];
 export const awards: Award[] = [
-  ["/img/national_quiz.jpg", "Director of Media", "National Quiz Competition 2.0", "BUFT Brand Ambassador Team · 2025"],
+  ["/img/national_quiz.jpg", "Director of Media", "National Quiz Competition 2025", "BUFT Brand Ambassador Team · 2025"],
   ["/img/quiz.jpg", "Media Coordinator Award", "Event & Media Recognition", "Honored for cross-team media coordination"],
   ["/img/seminar.jpg", "Head of Volunteer & IT", "MR Merchandiser 2025 & Seminars", "BUFT Merchandising Club & Textile Institute · 2025"],
 ];
