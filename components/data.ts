@@ -18,7 +18,7 @@ export const awards: Award[] = [
 export const roles: Role[] = [
   ["Office Secretary", "Frames of Freedom 2025", "BUFT Photography Club · 2025", "/img/Frames_of_Freedom.jpg"],
   ["Volunteer of IT", "Tools & Techniques for a Merchandiser 2024", "The Textile Institute"],
-  ["Technical & IT Team", "Zero Olympiad", "Kotha Jyoti Academy & TBSCS, Bangladesh"],
+  ["Technical & IT Team", "Zero Olympiad", "Fatiha Ayat Academy & TESOL Bangladesh"],
 ];
 export const skills: Record<string, [title: string, description: string][]> = {
   "Merchandising & Soft Skills": [
