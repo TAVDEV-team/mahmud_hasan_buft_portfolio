@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @theme inline {
-  --color-ink: #1e2a26; --color-paper: #fafaf8; --color-mist: #f2f2ef;
+  --color-ink: #f3f1ef; --color-paper: #111111; --color-mist: #1b1b1b;
+  --color-surface: #222222; --color-muted: #b7b7b7;
+  --color-accent: #bd2635; --color-accent-dark: #9f1f2c;
   --font-serif: var(--f-serif), Georgia, serif; --font-sans: var(--f-sans), sans-serif;
 }
 html { scroll-behavior: smooth; }

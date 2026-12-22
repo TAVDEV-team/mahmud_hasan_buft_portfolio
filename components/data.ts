@@ -1,9 +1,8 @@
-// Replace the email and phone: they were unreadable in the screenshot.
-export const contact = { email: "you@example.com", phone: "+8801XXXXXXXXX" };
+export const contact = { email: "mahmud35999@gmail.com", phone: "+8801619080590" };
 export const links = ["About", "Fieldwork", "Leadership", "Capabilities", "Contact"];
 type Factory = [tag: string, name: string, description: string, focus: string];
-type Award = [image: string, role: string, title: string, detail: string];
-type Role = [role: string, title: string, detail: string];
+type Award = [imageSrc: string, role: string, title: string, detail: string];
+type Role = [role: string, title: string, detail: string, imageSrc?: string];
 
 export const factories: Factory[] = [
   ["Denim & washing", "Tusuka Denim & Washing LTD.", "Observed enzyme, stone, bleach and acid wash processes and their effects on fabric texture and finishing.", "Wet processing"],
@@ -12,13 +11,13 @@ export const factories: Factory[] = [
   ["Materials & specs", "FNF Trend Fashion LTD.", "Gained practical insight into how raw materials, accessories and buyer requirements are coordinated.", "Sourcing & trims"],
 ];
 export const awards: Award[] = [
-  ["quiz", "Director of Media", "National Quiz Competition 2.0", "BUFT Brand Ambassador Team"],
-  ["award", "Media Coordinator Award", "Event & Media Recognition", "Honored for cross-team media coordination"],
-  ["seminar", "Head of Volunteer & IT", "MR Merchandiser 2025 & Seminars", "BUFT Merchandising Club & Textile Institute"],
+  ["/img/national_quiz.jpg", "Director of Media", "National Quiz Competition 2.0", "BUFT Brand Ambassador Team · 2025"],
+  ["/img/quiz.jpg", "Media Coordinator Award", "Event & Media Recognition", "Honored for cross-team media coordination"],
+  ["/img/seminar.jpg", "Head of Volunteer & IT", "MR Merchandiser 2025 & Seminars", "BUFT Merchandising Club & Textile Institute · 2025"],
 ];
 export const roles: Role[] = [
-  ["Office Secretary", "Frames of Freedom 2025", "BUFT Photography Club"],
-  ["Volunteer of IT", "Tools & Techniques for a Merchandiser", "The Textile Institute"],
+  ["Office Secretary", "Frames of Freedom 2025", "BUFT Photography Club · 2025", "/img/Frames_of_Freedom.jpg"],
+  ["Volunteer of IT", "Tools & Techniques for a Merchandiser 2024", "The Textile Institute"],
   ["Technical & IT Team", "Zero Olympiad", "Kotha Jyoti Academy & TBSCS, Bangladesh"],
 ];
 export const skills: Record<string, [title: string, description: string][]> = {
@@ -31,6 +30,10 @@ export const skills: Record<string, [title: string, description: string][]> = {
     ["Creative Thinking", "Practical problem solving across product development and visuals."],
     ["Adaptability & Continuous Learning", "Quick to adapt to new factory workflows, buyer standards and responsibilities."],
   ],
-  // Not visible in the screenshot: add the real content.
-  "Tools & Education": [["Education", "Apparel Merchandising & Management, BUFT."], ["Tools", "Add your tools here."]],
+  "Tools & Education": [
+    ["Bachelor", "Apparel Merchandising & Management, BGMEA University of Fashion & Technology (BUFT). CGPA 3.62 · 2023–Present."],
+    ["HSC", "Cumilla · Business Studies · GPA 5.00 · 2022."],
+    ["SSC", "Cumilla · Science · GPA 5.00 · 2020."],
+    ["Computer Skills", "Microsoft Word, Microsoft Excel, Microsoft PowerPoint and Canva."],
+  ],
 };

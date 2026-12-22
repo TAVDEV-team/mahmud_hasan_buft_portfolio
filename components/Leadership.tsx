@@ -7,11 +7,14 @@ export default function Leadership() {
           <div className={wrap}>
             <Heading eyebrow="Recognition & campus impact" title="Leadership in Action" />
             <div className="grid gap-4 md:grid-cols-3">
-              {awards.map(([i, r, t, d]) => (
-                <article key={t} className="border bg-white"><Photo name={i} alt={t} className="aspect-[3/2]" /><div className="p-4"><p className="text-xs uppercase text-neutral-500">{r}</p><h3 className="font-semibold">{t}</h3><p className={small}>{d}</p></div></article>
+              {awards.map(([src, r, t, d]) => (
+                <article key={t} className="border border-white/10 bg-surface"><Photo src={src} alt={t} className="aspect-[3/2]" /><div className="p-4"><p className="text-xs uppercase text-muted">{r}</p><h3 className="font-semibold">{t}</h3><p className={small}>{d}</p></div></article>
               ))}
-              {roles.map(([r, t, d]) => (
-                <article key={t} className={card}><p className="text-xs uppercase text-neutral-500">{r}</p><h3 className="font-semibold">{t}</h3><p className={small}>{d}</p></article>
+              {roles.map(([r, t, d, src]) => (
+                <article key={t} className={card}>
+                  {src && <Photo src={src} alt={t} className="mb-4 aspect-[3/2]" />}
+                  <p className="text-xs uppercase text-muted">{r}</p><h3 className="font-semibold">{t}</h3><p className={small}>{d}</p>
+                </article>
               ))}
             </div>
           </div>
