@@ -1,5 +1,5 @@
 export const contact = { email: "mahmud35999@gmail.com", phone: "+8801619080590" };
-export const links = ["About", "Fieldwork", "Leadership", "Capabilities", "Contact"];
+export const links = ["About", "Fieldwork", "Leadership", "Works", "Capabilities", "Contact"];
 type Factory = [tag: string, name: string, description: string, focus: string];
 type Award = [imageSrc: string, role: string, title: string, detail: string];
 type Role = [role: string, title: string, detail: string, imageSrc?: string];
