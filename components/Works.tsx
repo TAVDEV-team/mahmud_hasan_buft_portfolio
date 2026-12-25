@@ -10,11 +10,26 @@ export default function Works() {
         <Heading eyebrow="Selected Project" title="My Works" />
 
         <article className="grid overflow-hidden border border-white/10 bg-surface lg:grid-cols-12">
-          <Photo
-            src={`${BASE_PATH}/Screenshot From 2026-12-23 09-42-21.png`}
-            alt="Untamed Roots emerald velvet off-shoulder gown photoshoot"
-            className="aspect-[4/3] lg:col-span-6 lg:aspect-auto"
-          />
+          <div className="grid grid-cols-3 lg:col-span-6">
+            <Photo
+              src={`${BASE_PATH}/model_photos/IMG_2381.jpg`}
+              alt="Untamed Roots emerald fashion photoshoot, look 1"
+              className="aspect-[3/4] lg:aspect-auto"
+              position="object-[50%_25%]"
+            />
+            <Photo
+              src={`${BASE_PATH}/model_photos/IMG_2507.jpg`}
+              alt="Untamed Roots emerald fashion photoshoot, look 2"
+              className="aspect-[3/4] lg:aspect-auto"
+              position="object-[50%_25%]"
+            />
+            <Photo
+              src={`${BASE_PATH}/model_photos/IMG_2546.jpg`}
+              alt="Untamed Roots emerald fashion photoshoot, look 3"
+              className="aspect-[3/4] lg:aspect-auto"
+              position="object-[50%_25%]"
+            />
+          </div>
 
           <div className="flex flex-col justify-between gap-8 p-6 md:p-8 lg:col-span-6">
           <div>
