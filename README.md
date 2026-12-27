@@ -4,7 +4,7 @@ A professional portfolio website for **Md Mahmud Hasan Bhuiyan**, an Apparel Mer
 
 The site presents his education, factory fieldwork, leadership experience, entrepreneurial ventures, academic work, technical skills, and contact information in a responsive portfolio.
 
-**Live site:** https://mahmud-hasan-buft-portfolio.vercel.app
+**Live site:** https://www.mahmud-hasan-bhuiyan.com
 
 ## Features
 
@@ -16,6 +16,7 @@ The site presents his education, factory fieldwork, leadership experience, entre
 - Entrepreneurial journey
 - Featured academic product-development project
 - Dedicated works overview and project case-study pages
+- Dedicated entrepreneurial case-study pages
 - Skills and education section
 - Email, WhatsApp, and LinkedIn contact links
 - SEO metadata and XML sitemap
@@ -37,6 +38,10 @@ The site presents his education, factory fieldwork, leadership experience, entre
 | `/` | Main portfolio homepage |
 | `/works` | Portfolio works overview |
 | `/works/untamed-roots` | Detailed Untamed Roots product-development case study |
+| `/entrepreneurship/offshore-clothing` | Offshore Clothing venture case study |
+| `/entrepreneurship/mobile-devices-parts` | Mobile devices and replacement-parts venture case study |
+| `/entrepreneurship/manporl-fc` | Custom football jersey production case study |
+| `/robots.txt` | Crawling rules and sitemap discovery |
 | `/sitemap.xml` | Automatically generated XML sitemap |
 
 ## Homepage Sections

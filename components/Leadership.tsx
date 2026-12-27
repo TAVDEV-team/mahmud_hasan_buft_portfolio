@@ -12,7 +12,20 @@ export default function Leadership() {
               ))}
               {roles.map(([r, t, d, src]) => (
                 <article key={t} className={card}>
-                  {src && <Photo src={src} alt={t} className="mb-4 aspect-[3/2]" />}
+                  {Array.isArray(src) ? (
+                    <div className="mb-4 grid grid-cols-2 gap-2">
+                      {src.map((imageSrc, index) => (
+                        <Photo
+                          key={imageSrc}
+                          src={imageSrc}
+                          alt={`${t} - volunteer photo ${index + 1}`}
+                          className="aspect-[3/4]"
+                        />
+                      ))}
+                    </div>
+                  ) : src ? (
+                    <Photo src={src} alt={t} className="mb-4 aspect-[3/2]" />
+                  ) : null}
                   <p className="text-xs uppercase text-muted">{r}</p><h3 className="font-semibold">{t}</h3><p className={small}>{d}</p>
                 </article>
               ))}

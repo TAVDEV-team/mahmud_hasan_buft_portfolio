@@ -2,12 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
-import { Heading, Photo, wrap } from "../../components/ui";
+import { Photo, wrap } from "../../components/ui";
 
 export const metadata: Metadata = {
-  title: "Works | Md Mahmud Hasan Bhuiyan",
+  title: "Selected Works",
   description:
     "Selected apparel merchandising and product development work by Md Mahmud Hasan Bhuiyan.",
+  alternates: {
+    canonical: "/works",
+  },
+  openGraph: {
+    title: "Selected Works | Md Mahmud Hasan Bhuiyan",
+    description:
+      "Apparel merchandising, product development and technical portfolio work.",
+    url: "/works",
+  },
 };
 
 const BASE_PATH = "/projects/untamed_roots";
@@ -18,7 +27,10 @@ export default function WorksPage() {
       <Navbar />
       <main className="min-h-screen">
         <section className={wrap}>
-          <Heading eyebrow="Portfolio" title="Selected Works" />
+          <div className="mb-8 border-b border-white/10 pb-4">
+            <p className="text-xs uppercase tracking-widest text-accent">Portfolio</p>
+            <h1 className="font-serif text-4xl">Selected Works</h1>
+          </div>
 
           <article className="grid overflow-hidden border border-white/10 bg-surface lg:grid-cols-12">
             <div className="grid grid-cols-3 lg:col-span-6">

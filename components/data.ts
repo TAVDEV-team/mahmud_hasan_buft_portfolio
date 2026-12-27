@@ -7,7 +7,7 @@ export const contact = {
 export const links = ["About", "Fieldwork", "Leadership", "Entrepreneurship", "Works", "Capabilities", "Contact"];
 type Factory = [tag: string, name: string, description: string, focus: string];
 type Award = [imageSrc: string, role: string, title: string, detail: string];
-type Role = [role: string, title: string, detail: string, imageSrc?: string];
+type Role = [role: string, title: string, detail: string, imageSrc?: string | string[]];
 
 export const factories: Factory[] = [
   ["Denim & washing", "Tusuka Denim & Washing LTD.", "Observed enzyme, stone, bleach and acid wash processes and their effects on fabric texture and finishing.", "Wet processing"],
@@ -22,7 +22,15 @@ export const awards: Award[] = [
 ];
 export const roles: Role[] = [
   ["Office Secretary", "Frames of Freedom 2025", "BUFT Photography Club · 2025", "/img/Frames_of_Freedom.jpg"],
-  ["Volunteer of IT", "Tools & Techniques for a Merchandiser 2024", "The Textile Institute"],
+  [
+    "Volunteer of IT",
+    "Tools & Techniques for a Merchandiser 2024",
+    "The Textile Institute",
+    [
+      "/img/leadership/tools-techniques-volunteer-1.jpeg",
+      "/img/leadership/tools-techniques-volunteer-2.jpeg",
+    ],
+  ],
   ["Technical & IT Team", "Zero Olympiad", "Fatiha Ayat Academy & TESOL Bangladesh"],
 ];
 export const skills: Record<string, [title: string, description: string][]> = {

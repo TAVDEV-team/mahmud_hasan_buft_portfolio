@@ -9,6 +9,21 @@ export const metadata: Metadata = {
   title: "Untamed Roots | Md Mahmud Hasan Bhuiyan",
   description:
     "Untamed Roots is a 24-page high-fashion cosplay product development portfolio inspired by Katy Perry's Roar and the concept Discover a Soul in Nature. Featuring trend direction, material selection, digital drawings, technical specifications, and a final photoshoot.",
+  alternates: {
+    canonical: "/works/untamed-roots",
+  },
+  openGraph: {
+    title: "Untamed Roots | Md Mahmud Hasan Bhuiyan",
+    description:
+      "A nature-inspired apparel product development and tech pack project.",
+    url: "/works/untamed-roots",
+    images: [
+      {
+        url: "/projects/untamed_roots/Screenshot From 2026-12-23 09-42-21.png",
+        alt: "Untamed Roots emerald velvet fashion look",
+      },
+    ],
+  },
 };
 
 const BASE = "/projects/untamed_roots";
