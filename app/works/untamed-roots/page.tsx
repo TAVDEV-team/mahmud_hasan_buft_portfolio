@@ -105,6 +105,14 @@ export default function UntamedRootsPage() {
                 explores the relationship between personal strength and the
                 untamed beauty of the natural world.
               </p>
+
+              <p className="mt-4 border-l-4 border-accent pl-5 text-base leading-relaxed text-ink md:text-lg">
+                As a core team member and project leader, Mahmud coordinated
+                the team&apos;s creative direction, sourcing decisions,
+                technical development and final presentation. He helped convert
+                an original concept into a complete fashion portfolio and
+                on-location photoshoot.
+              </p>
             </div>
 
             <dl className="grid grid-cols-2 gap-6 border border-white/10 bg-surface p-6 text-sm md:grid-cols-4">
@@ -137,6 +145,24 @@ export default function UntamedRootsPage() {
                 </dd>
               </div>
             </dl>
+
+            <section className="border-l-4 border-accent bg-surface p-6">
+              <h2 className="font-serif text-2xl">Leadership &amp; Project Ownership</h2>
+              <ul className="mt-4 grid gap-3 text-sm text-muted md:grid-cols-3">
+                <li>
+                  Coordinated the team&apos;s work across concept development,
+                  visual research and portfolio presentation.
+                </li>
+                <li>
+                  Supported key decisions on fabric selection, product details,
+                  technical specifications and final look development.
+                </li>
+                <li>
+                  Led the project toward a complete outcome by organizing the
+                  technical materials and final photoshoot presentation.
+                </li>
+              </ul>
+            </section>
 
             <div className="overflow-hidden border border-white/10 bg-surface">
               <img
