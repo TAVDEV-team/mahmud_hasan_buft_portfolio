@@ -24,7 +24,7 @@ export default function Leadership({ featuredOnly = true }: LeadershipProps) {
               {awards.map(([src, r, t, d]) => (
                 <article key={t} className="border border-white/10 bg-surface"><Photo src={src} alt={t} className="aspect-[3/2]" /><div className="p-4"><p className="text-xs uppercase text-muted">{r}</p><h3 className="font-semibold">{t}</h3><p className={small}>{d}</p></div></article>
               ))}
-              {(featuredOnly ? roles.slice(0, 1) : roles).map(([r, t, d, src]) => (
+              {(featuredOnly ? [] : roles).map(([r, t, d, src]) => (
                 <article key={t} className={card}>
                   {src ? (
                     <Photo

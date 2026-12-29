@@ -4,7 +4,7 @@ export const contact = {
   whatsapp: "https://wa.me/8801619080590",
   linkedin: "https://www.linkedin.com/in/mahmud-hasan-746901454/",
 };
-export const links = ["About", "Leadership", "Works", "Fieldwork", "Skills", "Entrepreneurship", "Contact"];
+export const links = ["About", "Leadership", "Works", "Fieldwork", "Skills", "Entrepreneurship"];
 type Factory = [tag: string, name: string, description: string, focus: string];
 type Award = [imageSrc: string, role: string, title: string, detail: string];
 type Role = [role: string, title: string, detail: string, imageSrc?: string];
@@ -18,10 +18,10 @@ export const factories: Factory[] = [
 export const awards: Award[] = [
   ["/img/national_quiz.jpg", "Director of Media", "National Quiz Competition 2.0", "BUFT Brand Ambassador Team · 2026"],
   ["/img/quiz.jpg", "Media Coordinator Award", "National Quiz Competition 2025", "Honored for cross-team media coordination · 2025"],
-  ["/img/seminar.jpg", "Head of Volunteer & IT", "MR Merchandiser 2025 & Seminars", "BUFT Merchandising Club & Textile Institute · 2025"],
+  ["/img/Frames_of_Freedom.jpg", "Office Secretary", "Frames of Freedom 2025", "BUFT Photography Club · 2025"],
 ];
 export const roles: Role[] = [
-  ["Office Secretary", "Frames of Freedom 2025", "BUFT Photography Club · 2025", "/img/Frames_of_Freedom.jpg"],
+  ["Head of Volunteer & IT", "MR Merchandiser 2025 & Seminars", "BUFT Merchandising Club & Textile Institute · 2025", "/img/seminar.jpg"],
   [
     "Volunteer of IT",
     "Tools & Techniques for a Merchandiser 2024",

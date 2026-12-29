@@ -14,7 +14,7 @@ export default function Fieldwork() {
               ))}
             </div>
           </div>
-          <div className="mt-12">
+          {/* <div className="mt-12">
             <h3 className="mb-5 font-serif text-3xl">Hands-on Practice</h3>
             <div className="flex flex-col items-start gap-3 sm:flex-row sm:gap-6">
               {experienceProjects.map((project) => (
@@ -27,7 +27,7 @@ export default function Fieldwork() {
                 </Link>
               ))}
             </div>
-          </div>
+          </div> */}
         </section>
   );
 }
