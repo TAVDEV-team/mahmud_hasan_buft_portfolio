@@ -17,7 +17,7 @@ export const factories: Factory[] = [
 ];
 export const awards: Award[] = [
   ["/img/national_quiz.jpg", "Director of Media", "National Quiz Competition 2.0", "BUFT Brand Ambassador Team · 2026"],
-  ["/img/quiz.jpg", "Media Coordinator Award", "National Quiz Competition 2025", "Honored for cross-team media coordination . 2025"],
+  ["/img/quiz.jpg", "Media Coordinator Award", "National Quiz Competition 2025", "Honored for cross-team media coordination · 2025"],
   ["/img/seminar.jpg", "Head of Volunteer & IT", "MR Merchandiser 2025 & Seminars", "BUFT Merchandising Club & Textile Institute · 2025"],
 ];
 export const roles: Role[] = [
@@ -129,12 +129,10 @@ export const workProjects: Record<string, WorkProject> = {
       { label: "Outcome", value: "Poster presentation" },
     ],
     photoSections: [
-      { title: "Fabric Marking", photos: tshirtPhotos.slice(0, 3) },
-      { title: "Fabric Cutting", photos: tshirtPhotos.slice(3, 5) },
-      { title: "Sewing", photos: tshirtPhotos.slice(5, 8) },
-      { title: "Garment Work", photos: tshirtPhotos.slice(8, 11) },
-      { title: "Finished T-Shirt", photos: tshirtPhotos.slice(11, 13) },
-      { title: "Team Poster Presentation", photos: tshirtPhotos.slice(13) },
+      { title: "Fabric Marking", photos: [tshirtPhotos[0]] },
+      { title: "Fabric Cutting", photos: [tshirtPhotos[3]] },
+      { title: "Sewing", photos: [tshirtPhotos[5]] },
+      { title: "Finished T-Shirt", photos: [tshirtPhotos[11]] },
     ],
   },
   "shawl-production": {
@@ -224,7 +222,7 @@ export const leadershipExperiences = [
 
 export const skills: Record<string, [title: string, description: string][]> = {
   "Merchandising & Soft Skills": [
-    ["Communication", "Clear buyer, vendor and cross-functional team correspondence."],
+    ["Communication", "Clear communication with teammates and audiences."],
     ["Teamwork", "Collaborative coordination across merchandising, QC and production teams."],
     ["Leadership", "Proven ownership guiding volunteer teams and media operations."],
     ["Event Coordination", "Structured scheduling and task tracking under tight deadlines."],

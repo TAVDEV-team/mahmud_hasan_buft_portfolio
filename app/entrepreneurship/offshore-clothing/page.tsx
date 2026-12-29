@@ -7,7 +7,7 @@ import { wrap } from "../../../components/ui";
 export const metadata: Metadata = {
   title: "Offshore Clothing | Entrepreneurial Journey",
   description:
-    "The story behind Offshore Clothing, a Facebook-based fashion venture focused on sourcing, styling, content production and sales.",
+    "The story behind Offshore Clothing, a Facebook-based fashion venture focusing on sourcing, styling, content production and sales.",
   alternates: {
     canonical: "/entrepreneurship/offshore-clothing",
   },
@@ -38,27 +38,27 @@ export default function OffshoreClothingPage() {
             <div className="grid gap-8 lg:grid-cols-12">
               <div className="space-y-6 lg:col-span-8">
                 <p className="text-lg leading-relaxed text-muted">
-                  Offshore Clothing was a live fashion venture built around discovering what customers wanted before bringing each product to market.
+                  Offshore Clothing is a live fashion venture built around discovering what customers want before bringing each product to market.
                 </p>
 
                 <section className="space-y-4">
                   <h2 className="font-serif text-3xl">Limited Editions and Trending Products</h2>
                   <p className="leading-relaxed text-muted">
-                    The venture focused on limited-edition clothing and products that were trending at the time. Designs and looks were identified through market trends, customer preferences and available fashion styles.
+                    The venture focuses on limited-edition clothing and products that are trending. Designs and looks are identified through market trends, customer preferences and available fashion styles.
                   </p>
                 </section>
 
                 <section className="space-y-4">
                   <h2 className="font-serif text-3xl">Sourcing from Manufacturers and Buyers</h2>
                   <p className="leading-relaxed text-muted">
-                    Products were sourced from buyers, manufacturers and other commercial suppliers. This created a direct sourcing process based on availability, price, quality and demand rather than stocking a large general inventory.
+                    Products are sourced from buyers, manufacturers and other commercial suppliers. This creates a direct sourcing process based on availability, price, quality and demand rather than stocking a large general inventory.
                   </p>
                 </section>
 
                 <section className="space-y-4">
                   <h2 className="font-serif text-3xl">From Studio to Facebook Market</h2>
                   <p className="leading-relaxed text-muted">
-                    Sourced products were brought to the studio, where they were styled and presented through makeup, photography and video content. The finished visuals were used for social media marketing, and Facebook pages were used for both promotion and sales.
+                    Sourced products are brought to the studio, where they are styled and presented through makeup, photography and video content. The finished visuals are used for social media marketing, and Facebook pages are used for both promotion and sales.
                   </p>
                 </section>
               </div>

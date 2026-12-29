@@ -25,7 +25,7 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${project.title} | Md Mahmud Hasan Bhuiyan`,
+    title: project.title,
     description: project.story,
     alternates: {
       canonical: `/works/${project.slug}`,
@@ -125,18 +125,20 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
                 Project Photos
               </h2>
               <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {project.photos.map((photo) => (
-                  <figure
-                    key={photo.src}
-                    className="overflow-hidden border border-white/10 bg-surface"
-                  >
-                    <Photo
-                      src={photo.src}
-                      alt={photo.alt}
-                      className="aspect-[4/3]"
-                    />
-                  </figure>
-                ))}
+                {project.photos
+                  .filter((photo) => photo.src !== project.cover.src)
+                  .map((photo) => (
+                    <figure
+                      key={photo.src}
+                      className="overflow-hidden border border-white/10 bg-surface"
+                    >
+                      <Photo
+                        src={photo.src}
+                        alt={photo.alt}
+                        className="aspect-[4/3]"
+                      />
+                    </figure>
+                  ))}
               </div>
             </section>
           )}

@@ -6,7 +6,7 @@ import Footer from "../../../components/Footer";
 import { card, small, wrap } from "../../../components/ui";
 
 export const metadata: Metadata = {
-  title: "Untamed Roots | Md Mahmud Hasan Bhuiyan",
+  title: "Untamed Roots",
   description:
     "Untamed Roots is a 24-page high-fashion cosplay product development portfolio inspired by Katy Perry's Roar and the concept Discover a Soul in Nature. Featuring trend direction, material selection, digital drawings, technical specifications, and a final photoshoot.",
   alternates: {
@@ -345,7 +345,7 @@ export default function UntamedRootsPage() {
                   </div>
 
                   <div>
-                    <dt className="text-muted">Income / Lifestyle</dt>
+                    <dt className="text-muted">Income</dt>
                     <dd className="mt-0.5 font-medium">
                       ~35,000 · Upper Middle Class
                     </dd>

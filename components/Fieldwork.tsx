@@ -1,6 +1,6 @@
+import Link from "next/link";
 import { wrap, card, small, Photo, Heading } from "./ui";
 import { experienceProjects, factories } from "./data";
-import WorkProjectCards from "./WorkProjectCards";
 
 export default function Fieldwork() {
   return (
@@ -16,10 +16,17 @@ export default function Fieldwork() {
           </div>
           <div className="mt-12">
             <h3 className="mb-5 font-serif text-3xl">Hands-on Practice</h3>
-            <WorkProjectCards
-              projects={experienceProjects}
-              layout="experience"
-            />
+            <div className="flex flex-col items-start gap-3 sm:flex-row sm:gap-6">
+              {experienceProjects.map((project) => (
+                <Link
+                  key={project.slug}
+                  href={`/works/${project.slug}`}
+                  className="text-sm font-medium text-accent transition-colors hover:text-ink"
+                >
+                  {project.title} <span aria-hidden="true">&rarr;</span>
+                </Link>
+              ))}
+            </div>
           </div>
         </section>
   );

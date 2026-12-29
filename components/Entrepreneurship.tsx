@@ -36,28 +36,36 @@ export default function Entrepreneurship() {
         title="Entrepreneurial Journey"
       />
       <div className="grid gap-4 lg:grid-cols-3">
-        {ventures.map((venture) => (
-          <article
-            key={venture.title}
-            className={`${card} flex min-h-72 flex-col border-l-4 border-l-accent`}
+        <article className={`${card} flex min-h-72 flex-col border-l-4 border-l-accent`}>
+          <p className="text-xs uppercase tracking-wider text-accent">
+            {ventures[0].period}
+          </p>
+          <h3 className="mt-3 font-serif text-2xl text-ink">
+            {ventures[0].title}
+          </h3>
+          <p className="mt-3 text-sm leading-relaxed text-muted">
+            {ventures[0].description}
+          </p>
+          <Link
+            href={ventures[0].href}
+            className="mt-auto pt-5 text-sm font-medium text-accent transition-colors hover:text-ink"
           >
-            <p className="text-xs uppercase tracking-wider text-accent">
-              {venture.period}
-            </p>
-            <h3 className="mt-3 font-serif text-2xl text-ink">
-              {venture.title}
-            </h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted">
-              {venture.description}
-            </p>
+            Read the Story <span aria-hidden="true">&rarr;</span>
+          </Link>
+        </article>
+        <div className="grid gap-3 lg:col-span-2 lg:grid-cols-2">
+          {ventures.slice(1).map((venture) => (
             <Link
+              key={venture.title}
               href={venture.href}
-              className="mt-auto pt-5 text-sm font-medium text-accent transition-colors hover:text-ink"
+              className="flex min-h-16 flex-wrap items-baseline gap-x-2 border border-white/10 bg-surface px-4 py-3 text-sm transition-colors hover:border-accent"
             >
-              Read the Story <span aria-hidden="true">&rarr;</span>
+              <span className="text-xs text-accent">{venture.period}</span>
+              <span className="font-medium text-ink">{venture.title}</span>
+              <span aria-hidden="true" className="ml-auto text-accent">&rarr;</span>
             </Link>
-          </article>
-        ))}
+          ))}
+        </div>
       </div>
     </section>
   );
