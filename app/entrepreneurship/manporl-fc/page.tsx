@@ -31,7 +31,7 @@ export default function ManporlFcPage() {
 
           <div className="mt-8">
             <p className="text-xs uppercase tracking-widest text-accent">
-              Custom Jersey Production · High School, Class 8–10
+              Manporl FC · High School, Class 8–10
             </p>
             <h1 className="mt-3 font-serif text-4xl">Manporl FC</h1>
 

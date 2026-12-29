@@ -5,14 +5,14 @@ import Footer from "../../../components/Footer";
 import { wrap } from "../../../components/ui";
 
 export const metadata: Metadata = {
-  title: "Mobile Devices & Parts Venture | Entrepreneurial Journey",
+  title: "Future Gadgets | Entrepreneurial Journey",
   description:
     "The story of a mobile devices and parts resale venture focused on low-cost sourcing and profitable retail sales.",
   alternates: {
     canonical: "/entrepreneurship/mobile-devices-parts",
   },
   openGraph: {
-    title: "Mobile Devices & Parts Venture | Md Mahmud Hasan Bhuiyan",
+    title: "Future Gadgets | Md Mahmud Hasan Bhuiyan",
     description:
       "Mobile and replacement-parts sourcing, negotiation and direct customer resale.",
     url: "/entrepreneurship/mobile-devices-parts",
@@ -34,7 +34,7 @@ export default function MobileDevicesPartsPage() {
               Mobile Retail · 2021 – 2022
             </p>
             <h1 className="mt-3 font-serif text-4xl">
-              Mobile Devices & Parts Venture
+              Future Gadgets
             </h1>
 
             <div className="grid gap-8 lg:grid-cols-12">
