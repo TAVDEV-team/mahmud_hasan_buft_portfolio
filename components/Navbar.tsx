@@ -7,7 +7,11 @@ export default function Navbar() {
   const items = links.map((l) => (
     <a
       key={l}
-      href={l === "Works" ? "/works" : `/#${l.toLowerCase()}`}
+      href={
+        l === "Works"
+          ? "/works"
+          : `/#${l === "Skills" ? "capabilities" : l.toLowerCase()}`
+      }
       onClick={() => setOpen(false)}
       className="transition-colors hover:text-accent"
     >

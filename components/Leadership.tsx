@@ -1,5 +1,5 @@
 import { wrap, card, small, Photo, Heading } from "./ui";
-import { awards, roles } from "./data";
+import { awards, leadershipExperiences, roles } from "./data";
 
 export default function Leadership() {
   return (
@@ -25,6 +25,18 @@ export default function Leadership() {
                     />
                   ) : null}
                   <p className="text-xs uppercase text-muted">{r}</p><h3 className="font-semibold">{t}</h3><p className={small}>{d}</p>
+                </article>
+              ))}
+              {leadershipExperiences.map((experience) => (
+                <article key={experience.title} className={card}>
+                  <Photo
+                    src={experience.photo.src}
+                    alt={experience.photo.alt}
+                    className="mb-4 aspect-[3/2]"
+                  />
+                  <p className="text-xs uppercase text-muted">Club Leadership</p>
+                  <h3 className="font-semibold">{experience.title}</h3>
+                  <p className={small}>{experience.story}</p>
                 </article>
               ))}
             </div>

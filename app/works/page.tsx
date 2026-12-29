@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
+import { workProjects } from "../../components/data";
+import FeaturedWorkProject from "../../components/FeaturedWorkProject";
+import WorkProjectCards from "../../components/WorkProjectCards";
 import { Photo, wrap } from "../../components/ui";
 
 export const metadata: Metadata = {
@@ -86,6 +89,17 @@ export default function WorksPage() {
               </Link>
             </div>
           </article>
+          <div className="mt-12">
+            <FeaturedWorkProject project={workProjects.tshirt} />
+          </div>
+          <div className="mt-4">
+            <WorkProjectCards
+              projects={[
+                workProjects["shawl-production"],
+                workProjects["chemical-lab"],
+              ]}
+            />
+          </div>
         </section>
       </main>
       <Footer />

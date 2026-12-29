@@ -1,5 +1,7 @@
 import Link from "next/link";
+import { workProjects } from "./data";
 import { Heading, Photo, wrap } from "./ui";
+import FeaturedWorkProject from "./FeaturedWorkProject";
 
 const BASE_PATH = "/projects/untamed_roots";
 
@@ -7,7 +9,7 @@ export default function Works() {
   return (
     <section id="works" className="bg-mist">
       <div className={wrap}>
-        <Heading eyebrow="Selected Project" title="My Works" />
+        <Heading eyebrow="Selected Projects" title="My Works" />
 
         <article className="grid overflow-hidden border border-white/10 bg-surface lg:grid-cols-12">
           <div className="grid grid-cols-3 lg:col-span-6">
@@ -79,6 +81,9 @@ export default function Works() {
             </Link>
           </div>
         </article>
+        <div className="mt-12">
+          <FeaturedWorkProject project={workProjects.tshirt} />
+        </div>
       </div>
     </section>
   );
