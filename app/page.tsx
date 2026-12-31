@@ -16,8 +16,8 @@ export default function Home() {
       <main>
         <Hero />
         <About />
-        <Leadership />
         <Fieldwork />
+        <Leadership />
         <Works />
         <Skills />
         <Entrepreneurship />
