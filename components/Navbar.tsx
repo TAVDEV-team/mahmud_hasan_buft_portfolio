@@ -8,9 +8,7 @@ export default function Navbar() {
     <a
       key={l}
       href={
-        l === "Works"
-          ? "/works"
-          : `/#${l === "Skills" ? "capabilities" : l.toLowerCase()}`
+         `/#${l === "Skills" ? "capabilities" : l.toLowerCase()}`
       }
       onClick={() => setOpen(false)}
       className="transition-colors hover:text-accent"
